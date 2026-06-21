@@ -1,0 +1,1 @@
+PREMIUM_LABEL_MAP = {0: "Low",1: "Medium",2: "High"}
